@@ -21,8 +21,8 @@ active_otps = {}
 # --- FIREBASE & EMAIL SECURITY GATEWAY CONFIGURATION ---
 FIREBASE_DB_URL = "https://otp-de60a-default-rtdb.firebaseio.com/"
 
-SENDER_EMAIL = 'your-gmail@gmail.com'      # Aapka business Gmail id
-RESEND_API_KEY = 're_123456789...'        # Resend.com ki free API Key (Render settings me add karein)
+SENDER_EMAIL = 'mreward454@gmail.com'      # Aapka business Gmail id
+RESEND_API_KEY = 'duoe aswp cfgh tuut'        # Resend.com ki free API Key (Render settings me add karein)
 
 # ==================== GMAIL IMAP TRANSACTION MATCHING SCANNER ====================
 
